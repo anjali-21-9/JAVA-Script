@@ -1,0 +1,43 @@
+<script>
+
+    //Simple for loop
+    // for (let i=0;i<=5;i++){
+    //     console.log(i)
+    // }
+
+    //task : log in console: 6 9 12
+    // for (let i=6;i<=12;i+=3){
+    //     console.log(i)
+    // }
+
+    //simple while loop
+    let i = 0
+    while(i<=5) {
+        i === 3 ? console.log() : console.log(i)
+        i++
+    }
+
+    let j = 0
+    do{
+        console.log(j)
+        j++
+    } while (j<=5)
+
+    let todos = [
+        { taskName: 'Learn javaScript', status: 'Running'},
+        { taskName: 'Learn python', status: 'Completed'},
+        { taskName: 'Learn React', status: 'No - learning'}
+    ]
+
+    for (i = 0; i < todos.length; i++) {
+        for(let key in todos[i]) {
+            console.log(`${key}: ${todos[i][key]}`);
+        }
+    }
+
+    //foreach loop
+    let name = ["Anjali", "Dasvi", "Nensi"];
+    name.forEach((name) => {
+            console.log(name);
+    });
+</script>

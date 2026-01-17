@@ -1,0 +1,90 @@
+<html>
+    <head>
+        <title>Array</title>
+        <script src="array.html" defer></script>
+    </head>
+
+    <body>
+        <script>
+            let array1 = ["anjali" , 3, 5.2, true]
+            console.log(array1)
+
+            array1.push("New Element")
+            console.log(array1)
+
+            array1.pop()
+            console.log(array1)
+
+            array1.unshift("New Element")
+            console.log(array1)
+
+            array1.shift()
+            console.log(array1)
+
+            console.log(array1.length)
+
+            console.log(array1[0])
+            console.log(array1[3])
+            console.log(array1[2])
+
+            array1[2] = 6;
+            console.log(array1[2])
+
+            array1.splice(1,2)
+            console.log(array1)
+
+            array1.splice(1, 0, "New Element")
+            console.log(array1)
+
+            let fruit = []
+            fruit.push("apple")
+            fruit.push("banana")
+            fruit.push("mango")
+            fruit.push("orange")
+            fruit.push("pineapple")
+            fruit.push("grapes")
+
+            console.log(fruit)
+            console.log(fruit.length)
+
+            subArrayOfFruits = fruit.filter((fruit) => {
+                return fruit.startsWith("p")
+            });
+            console.log(subArrayOfFruits)
+
+            let number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+            console.log(number)
+            let  numberDouble = number.map((number) => {
+
+            })
+            console.log(numberDouble)
+
+            let todo1 = {
+                taskname:"Learn React",
+                status: "completed",
+                taskname: "Learn JavaScript",
+                time: [10,0],
+                onDelete: () => {
+                    console.log("Delete")
+                }
+            }
+
+            console.log(todo1.taskname)
+            console.log(todo1["status"])
+
+            todo1.taskname = "Learn Python"
+            todo1["status"] = "in-progress"
+            console.log(todo1)
+
+            console.log(todo1.time)
+            todo1.time.push(12)
+            todo1.time.splice(1, 2, 15, 36, 6)
+            console.log(todo1.time)
+            todo1.onDelete()
+            
+            let container = document.getElementById("container")
+            let h1 = document.createElement("h1")
+
+        </script>
+    </body>
+</html>
